@@ -1,5 +1,5 @@
 {
- "aggiornato": "2026-11-24",
+ "aggiornato": "2026-12-01",
  "lega": {
   "nome": "Fanta SMS Engineering",
   "stagione": "2026/27",
@@ -3602,34 +3602,257 @@
     {
      "casa": "vesuviani",
      "fuori": "zonaflegrea",
-     "gc": null,
-     "gf": null,
-     "pc": null,
-     "pf": null
+     "gc": 3,
+     "gf": 3,
+     "pc": 79,
+     "pf": 82.5,
+     "ev": [
+      [
+       "c",
+       "gol",
+       "Provstgaard"
+      ],
+      [
+       "c",
+       "gol",
+       "Elmas"
+      ],
+      [
+       "c",
+       "gol",
+       "Martinez L."
+      ],
+      [
+       "c",
+       "ass",
+       "Mora"
+      ],
+      [
+       "c",
+       "amm",
+       "Barella"
+      ],
+      [
+       "c",
+       "amm",
+       "Moreira"
+      ],
+      [
+       "c",
+       "rs",
+       "Kessiè"
+      ],
+      [
+       "c",
+       "cs",
+       "Svilar"
+      ],
+      [
+       "f",
+       "gol",
+       "Isaksen"
+      ],
+      [
+       "f",
+       "gol",
+       "Malen"
+      ],
+      [
+       "f",
+       "ass",
+       "Zalewski"
+      ],
+      [
+       "f",
+       "ass",
+       "Zalewski"
+      ],
+      [
+       "f",
+       "ass",
+       "Malen"
+      ],
+      [
+       "f",
+       "cs",
+       "Provedel"
+      ],
+      [
+       "f",
+       "pm",
+       "Isaksen"
+      ]
+     ]
     },
     {
      "casa": "futuro",
      "fuori": "scarsenal",
-     "gc": null,
-     "gf": null,
-     "pc": null,
-     "pf": null
+     "gc": 1,
+     "gf": 3,
+     "pc": 70,
+     "pf": 80.5,
+     "ev": [
+      [
+       "c",
+       "gol",
+       "Paz N."
+      ],
+      [
+       "c",
+       "ass",
+       "Paz N."
+      ],
+      [
+       "c",
+       "amm",
+       "Coco"
+      ],
+      [
+       "c",
+       "cs",
+       "Maignan"
+      ],
+      [
+       "c",
+       "pm",
+       "Paz N."
+      ],
+      [
+       "f",
+       "gol",
+       "Rabiot"
+      ],
+      [
+       "f",
+       "gol",
+       "Soulè"
+      ],
+      [
+       "f",
+       "gol",
+       "Soulè"
+      ],
+      [
+       "f",
+       "amm",
+       "Carlos Augusto"
+      ],
+      [
+       "f",
+       "pm",
+       "Rabiot"
+      ],
+      [
+       "f",
+       "pm",
+       "Soulè"
+      ]
+     ]
     },
     {
      "casa": "orsonaldo",
      "fuori": "veeam",
-     "gc": null,
-     "gf": null,
-     "pc": null,
-     "pf": null
+     "gc": 1,
+     "gf": 1,
+     "pc": 70,
+     "pf": 69.5,
+     "ev": [
+      [
+       "c",
+       "amm",
+       "Zortea"
+      ],
+      [
+       "c",
+       "cs",
+       "Butez"
+      ],
+      [
+       "f",
+       "ass",
+       "Zaniolo"
+      ],
+      [
+       "f",
+       "ass",
+       "Zaccagni"
+      ],
+      [
+       "f",
+       "ass",
+       "Zaccagni"
+      ],
+      [
+       "f",
+       "amm",
+       "Valle"
+      ],
+      [
+       "f",
+       "amm",
+       "Da Cunha"
+      ],
+      [
+       "f",
+       "amm",
+       "Delprato"
+      ],
+      [
+       "f",
+       "esp",
+       "Kolo Muani"
+      ],
+      [
+       "f",
+       "cs",
+       "Milinkovic-Savic V."
+      ]
+     ]
     },
     {
      "casa": "backend",
      "fuori": "dns",
-     "gc": null,
-     "gf": null,
-     "pc": null,
-     "pf": null
+     "gc": 2,
+     "gf": 1,
+     "pc": 76,
+     "pf": 69,
+     "ev": [
+      [
+       "c",
+       "gol",
+       "Thuram"
+      ],
+      [
+       "c",
+       "gol",
+       "Thuram"
+      ],
+      [
+       "c",
+       "cs",
+       "Palmisani"
+      ],
+      [
+       "c",
+       "pm",
+       "Thuram"
+      ],
+      [
+       "f",
+       "gol",
+       "Krstovic"
+      ],
+      [
+       "f",
+       "ass",
+       "Koné M."
+      ],
+      [
+       "f",
+       "pm",
+       "Krstovic"
+      ]
+     ]
     }
    ],
    "data": "2026-11-29"
@@ -5753,43 +5976,63 @@
    "partite": [
     [
      "Cagliari",
-     "Milan"
+     "Milan",
+     0,
+     1
     ],
     [
      "Como",
-     "Juventus"
+     "Juventus",
+     3,
+     0
     ],
     [
      "Frosinone",
-     "Parma"
+     "Parma",
+     3,
+     0
     ],
     [
      "Inter",
-     "Genoa"
+     "Genoa",
+     4,
+     0
     ],
     [
      "Lecce",
-     "Atalanta"
+     "Atalanta",
+     1,
+     2
     ],
     [
      "Roma",
-     "Monza"
+     "Monza",
+     4,
+     0
     ],
     [
      "Sassuolo",
-     "Napoli"
+     "Napoli",
+     0,
+     0
     ],
     [
      "Torino",
-     "Lazio"
+     "Lazio",
+     1,
+     2
     ],
     [
      "Udinese",
-     "Fiorentina"
+     "Fiorentina",
+     1,
+     0
     ],
     [
      "Venezia",
-     "Bologna"
+     "Bologna",
+     0,
+     0
     ]
    ]
   },
