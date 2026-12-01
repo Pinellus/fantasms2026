@@ -590,6 +590,7 @@ async function carica(primo) {
     D = d; T = Object.fromEntries(D.squadre.map(s => [s.id, s]));
     const fin = finestre();
     DICH = fin.length ? dich.map(x => Object.assign({}, x, { n: giornataDi(x.ts, fin).n })) : [];
+    { const g0 = x => { const a = x.split('-').map(Number); return Date.UTC(a[0], a[1] - 1, a[2]); }; DICH = DICH.filter(x => { const g = fin.find(w => w.g.n === x.n).g; return x.ts >= g0(g.data) - 86400000; }); } // sulla TV contano solo i commenti da sabato (giorno prima del turno): quelli di venerdi' prima delle partite parlano ancora della giornata precedente
     { const ult = {}; DICH.forEach(x => { const k = x.sq + '|' + x.n; if (!ult[k] || x.ts > ult[k].ts) ult[k] = x; }); DICH = DICH.filter(x => ult[x.sq + '|' + x.n] === x); } // una squadra, una dichiarazione per giornata: vale l'ultima
     const sig = JSON.stringify(d) + JSON.stringify(DICH);
     if (sig !== sigDati) { sigDati = sig; disegna(); } // le diapositive si rifanno solo se i dati sono cambiati
