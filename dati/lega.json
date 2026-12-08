@@ -1,5 +1,5 @@
 {
- "aggiornato": "2026-12-01",
+ "aggiornato": "2026-12-08",
  "lega": {
   "nome": "Fanta SMS Engineering",
   "stagione": "2026/27",
@@ -3866,34 +3866,197 @@
     {
      "casa": "dns",
      "fuori": "vesuviani",
-     "gc": null,
-     "gf": null,
-     "pc": null,
-     "pf": null
+     "gc": 2,
+     "gf": 0,
+     "pc": 75,
+     "pf": 64,
+     "ev": [
+      [
+       "c",
+       "gol",
+       "Pobega"
+      ],
+      [
+       "c",
+       "gol",
+       "Krstovic"
+      ],
+      [
+       "c",
+       "ass",
+       "Jimenez A."
+      ],
+      [
+       "c",
+       "amm",
+       "Kamara H."
+      ],
+      [
+       "c",
+       "amm",
+       "Pobega"
+      ],
+      [
+       "c",
+       "cs",
+       "Vicario"
+      ],
+      [
+       "c",
+       "pm",
+       "Krstovic"
+      ],
+      [
+       "f",
+       "amm",
+       "Mancini"
+      ]
+     ]
     },
     {
      "casa": "zonaflegrea",
      "fuori": "futuro",
-     "gc": null,
-     "gf": null,
-     "pc": null,
-     "pf": null
+     "gc": 0,
+     "gf": 1,
+     "pc": 60.5,
+     "pf": 68,
+     "ev": [
+      [
+       "c",
+       "amm",
+       "Malen"
+      ],
+      [
+       "c",
+       "rs",
+       "Malen"
+      ],
+      [
+       "f",
+       "gol",
+       "Varela G."
+      ],
+      [
+       "f",
+       "amm",
+       "Laurientè"
+      ],
+      [
+       "f",
+       "cs",
+       "Maignan"
+      ]
+     ]
     },
     {
      "casa": "veeam",
      "fuori": "backend",
-     "gc": null,
-     "gf": null,
-     "pc": null,
-     "pf": null
+     "gc": 2,
+     "gf": 3,
+     "pc": 72,
+     "pf": 81,
+     "ev": [
+      [
+       "c",
+       "gol",
+       "Zaccagni"
+      ],
+      [
+       "c",
+       "gol",
+       "Esposito F.P."
+      ],
+      [
+       "c",
+       "ass",
+       "Dimarco"
+      ],
+      [
+       "c",
+       "rs",
+       "McTominay"
+      ],
+      [
+       "c",
+       "pm",
+       "Esposito F.P."
+      ],
+      [
+       "f",
+       "gol",
+       "Thuram"
+      ],
+      [
+       "f",
+       "ass",
+       "Bremer"
+      ],
+      [
+       "f",
+       "ass",
+       "Maldini"
+      ],
+      [
+       "f",
+       "ass",
+       "Noslin"
+      ],
+      [
+       "f",
+       "rp",
+       "Skorupski"
+      ],
+      [
+       "f",
+       "cs",
+       "Skorupski"
+      ],
+      [
+       "f",
+       "pm",
+       "Skorupski"
+      ]
+     ]
     },
     {
      "casa": "scarsenal",
      "fuori": "orsonaldo",
-     "gc": null,
-     "gf": null,
-     "pc": null,
-     "pf": null
+     "gc": 0,
+     "gf": 1,
+     "pc": 64,
+     "pf": 71.5,
+     "ev": [
+      [
+       "c",
+       "amm",
+       "Zappacosta"
+      ],
+      [
+       "c",
+       "amm",
+       "Soulè"
+      ],
+      [
+       "c",
+       "pm",
+       "Woltemade"
+      ],
+      [
+       "f",
+       "gol",
+       "Mangas"
+      ],
+      [
+       "f",
+       "ass",
+       "Mangas"
+      ],
+      [
+       "f",
+       "pm",
+       "Mangas"
+      ]
+     ]
     }
    ],
    "data": "2026-12-06"
@@ -6042,43 +6205,63 @@
    "partite": [
     [
      "Bologna",
-     "Roma"
+     "Roma",
+     1,
+     0
     ],
     [
      "Fiorentina",
-     "Cagliari"
+     "Cagliari",
+     3,
+     1
     ],
     [
      "Frosinone",
-     "Inter"
+     "Inter",
+     4,
+     4
     ],
     [
      "Genoa",
-     "Torino"
+     "Torino",
+     2,
+     2
     ],
     [
      "Juventus",
-     "Udinese"
+     "Udinese",
+     4,
+     0
     ],
     [
      "Lazio",
-     "Atalanta"
+     "Atalanta",
+     2,
+     2
     ],
     [
      "Milan",
-     "Parma"
+     "Parma",
+     1,
+     0
     ],
     [
      "Monza",
-     "Como"
+     "Como",
+     2,
+     0
     ],
     [
      "Napoli",
-     "Lecce"
+     "Lecce",
+     0,
+     1
     ],
     [
      "Venezia",
-     "Sassuolo"
+     "Sassuolo",
+     2,
+     1
     ]
    ]
   },
